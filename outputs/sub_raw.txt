@@ -6,7 +6,7 @@ hy2://dongtaiwang.com@[2001:bc8:32d7:17b::15]:22000?insecure=1&sni=www.microsoft
 hy2://dongtaiwang.com@[2001:bc8:32d7:17b::17]:22000?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7%20FR-HYSTERIA2-6
 hy2://dongtaiwang.com@[2001:bc8:32d7:17b::16]:22000?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7%20FR-HYSTERIA2-7
 hy2://dongtaiwang.com@[2001:bc8:32d7:17b::11]:22000?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7%20FR-HYSTERIA2-8
-hysteria://62.210.124.132:24667?upmbps=11&downmbps=55&auth=dongtaiwang.com&insecure=1&peer=bing.com&alpn=h3#%F0%9F%87%AB%F0%9F%87%B7%20FR-HYSTERIA-9
+hysteria://62.210.70.191:24667?upmbps=11&downmbps=55&auth=dongtaiwang.com&insecure=1&peer=bing.com&alpn=h3#%F0%9F%87%AB%F0%9F%87%B7%20FR-HYSTERIA-9
 hy2://dongtaiwang.com@[2001:bc8:32d7:17b::13]:22000?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7%20FR-HYSTERIA2-10
 hy2://dongtaiwang.com@[2001:bc8:32d7:17b::10]:22000?insecure=1&sni=www.microsoft.com#%F0%9F%87%AB%F0%9F%87%B7%20FR-HYSTERIA2-11
 hysteria://5.83.129.90:54177?upmbps=11&downmbps=55&auth=dongtaiwang.com&insecure=1&peer=apple.com&alpn=h3#%F0%9F%87%A9%F0%9F%87%AA%20DE-HYSTERIA-12
