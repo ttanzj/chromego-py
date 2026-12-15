@@ -121,7 +121,7 @@
       "type": "hysteria",
       "tag": "https://alvin9999.com",
       "server": "137.175.82.41",
-      "server_port": 20022,
+      "server_port": 35678,
       "up_mbps": 20,
       "down_mbps": 20,
       "auth_str": "dongtaiwang.com",
@@ -158,149 +158,6 @@
   }
 }
 
-{
-  "log": {
-    "level": "info",
-    "timestamp": true
-  },
-  "dns": {
-    "servers": [
-      {
-        "tag": "proxy-dns",
-        "type": "https",
-        "server": "1.1.1.1",
-        "detour": "Alvin9999-newpac"
-      },
-      {
-        "tag": "local-dns",
-        "type": "local"
-      }
-    ],
-    "final": "proxy-dns",
-    "strategy": "ipv4_only"
-  },
-  "inbounds": [
-    {
-      "type": "mixed",
-      "tag": "mixed-in",
-      "listen": "127.0.0.1",
-      "listen_port": 1080,
-      "set_system_proxy": false
-    }
-  ],
-  "outbounds": [
-    {
-      "type": "hysteria",
-      "tag": "Alvin9999-newpac",
-      "server": "137.175.82.43",
-      "server_port": 20022,
-      "up_mbps": 20,
-      "down_mbps": 20,
-      "auth_str": "dongtaiwang.com",
-      "tls": {
-        "enabled": true,
-        "insecure": true,
-        "server_name": "bing.com",
-        "alpn": ["h3"]
-      }
-    },
-    {
-      "type": "direct",
-      "tag": "direct"
-    }
-  ],
-  "route": {
-    "rules": [
-      {
-        "inbound": "mixed-in",
-        "action": "sniff"
-      },
-      {
-        "protocol": "dns",
-        "action": "hijack-dns"
-      },
-      {
-        "ip_is_private": true,
-        "outbound": "direct"
-      }
-    ],
-    "default_domain_resolver": "local-dns",
-    "auto_detect_interface": true,
-    "final": "Alvin9999-newpac"
-  }
-}
-
-{
-  "log": {
-    "level": "info",
-    "timestamp": true
-  },
-  "dns": {
-    "servers": [
-      {
-        "tag": "proxy-dns",
-        "type": "https",
-        "server": "1.1.1.1",
-        "detour": "https://alvin9999.com"
-      },
-      {
-        "tag": "local-dns",
-        "type": "local"
-      }
-    ],
-    "final": "proxy-dns",
-    "strategy": "ipv4_only"
-  },
-  "inbounds": [
-    {
-      "type": "mixed",
-      "tag": "mixed-in",
-      "listen": "127.0.0.1",
-      "listen_port": 1080,
-      "set_system_proxy": false
-    }
-  ],
-  "outbounds": [
-    {
-      "type": "hysteria",
-      "tag": "https://alvin9999.com",
-      "server": "137.175.82.42",
-      "server_port": 20022,
-      "up_mbps": 20,
-      "down_mbps": 20,
-      "auth_str": "dongtaiwang.com",
-      "tls": {
-        "enabled": true,
-        "insecure": true,
-        "server_name": "bing.com",
-        "alpn": ["h3"]
-      }
-    },
-    {
-      "type": "direct",
-      "tag": "direct"
-    }
-  ],
-  "route": {
-    "rules": [
-      {
-        "inbound": "mixed-in",
-        "action": "sniff"
-      },
-      {
-        "protocol": "dns",
-        "action": "hijack-dns"
-      },
-      {
-        "ip_is_private": true,
-        "outbound": "direct"
-      }
-    ],
-    "default_domain_resolver": "local-dns",
-    "auto_detect_interface": true,
-    "final": "https://alvin9999.com"
-  }
-}
 
 {
   "log": {
@@ -337,7 +194,7 @@
       "type": "hysteria",
       "tag": "https://alvin9999.com",
       "server": "137.175.82.41",
-      "server_port": 20022,
+      "server_port": 25674,
       "up_mbps": 20,
       "down_mbps": 20,
       "auth_str": "dongtaiwang.com",
@@ -374,6 +231,7 @@
   }
 }
 
+
 {
   "log": {
     "level": "info",
@@ -408,8 +266,8 @@
     {
       "type": "hysteria",
       "tag": "https://alvin9999.com",
-      "server": "137.175.82.42",
-      "server_port": 20022,
+      "server": "137.175.82.41",
+      "server_port": 25674,
       "up_mbps": 20,
       "down_mbps": 20,
       "auth_str": "dongtaiwang.com",
@@ -445,6 +303,153 @@
     "final": "https://alvin9999.com"
   }
 }
+
+
+{
+  "log": {
+    "level": "info",
+    "timestamp": true
+  },
+  "dns": {
+    "servers": [
+      {
+        "tag": "proxy-dns",
+        "type": "https",
+        "server": "1.1.1.1",
+        "detour": "https://alvin9999.com"
+      },
+      {
+        "tag": "local-dns",
+        "type": "local"
+      }
+    ],
+    "final": "proxy-dns",
+    "strategy": "ipv4_only"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 1080,
+      "set_system_proxy": false
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "hysteria",
+      "tag": "https://alvin9999.com",
+      "server": "137.175.82.41",
+      "server_port": 35678,
+      "up_mbps": 20,
+      "down_mbps": 20,
+      "auth_str": "dongtaiwang.com",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "bing.com",
+        "alpn": ["h3"]
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "inbound": "mixed-in",
+        "action": "sniff"
+      },
+      {
+        "protocol": "dns",
+        "action": "hijack-dns"
+      },
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "default_domain_resolver": "local-dns",
+    "auto_detect_interface": true,
+    "final": "https://alvin9999.com"
+  }
+}
+
+
+{
+  "log": {
+    "level": "info",
+    "timestamp": true
+  },
+  "dns": {
+    "servers": [
+      {
+        "tag": "proxy-dns",
+        "type": "https",
+        "server": "1.1.1.1",
+        "detour": "https://alvin9999.com"
+      },
+      {
+        "tag": "local-dns",
+        "type": "local"
+      }
+    ],
+    "final": "proxy-dns",
+    "strategy": "ipv4_only"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 1080,
+      "set_system_proxy": false
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "hysteria",
+      "tag": "https://alvin9999.com",
+      "server": "137.175.82.41",
+      "server_port": 25674,
+      "up_mbps": 20,
+      "down_mbps": 20,
+      "auth_str": "dongtaiwang.com",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "bing.com",
+        "alpn": ["h3"]
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "inbound": "mixed-in",
+        "action": "sniff"
+      },
+      {
+        "protocol": "dns",
+        "action": "hijack-dns"
+      },
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "default_domain_resolver": "local-dns",
+    "auto_detect_interface": true,
+    "final": "https://alvin9999.com"
+  }
+}
+
 
 
 # ==================== QUICK ====================
