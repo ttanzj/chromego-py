@@ -139,7 +139,7 @@ proxies:
   - h3
 - name: 🇫🇷 FR-HYSTERIA2-12
   type: hysteria2
-  server: 2001:bc8:32d7:17b::3
+  server: 2001:bc8:32d7:17b::4
   port: 22000
   password: dongtaiwang.com
   auth-str: dongtaiwang.com
@@ -149,7 +149,7 @@ proxies:
   - h3
 - name: 🇫🇷 FR-HYSTERIA2-13
   type: hysteria2
-  server: 2001:bc8:32d7:17b::4
+  server: 2001:bc8:32d7:17b::8
   port: 22000
   password: dongtaiwang.com
   auth-str: dongtaiwang.com
@@ -159,16 +159,6 @@ proxies:
   - h3
 - name: 🇫🇷 FR-HYSTERIA2-14
   type: hysteria2
-  server: 2001:bc8:32d7:17b::8
-  port: 22000
-  password: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  sni: www.microsoft.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: 🇫🇷 FR-HYSTERIA2-15
-  type: hysteria2
   server: 2001:bc8:32d7:17b::6
   port: 22000
   password: dongtaiwang.com
@@ -177,7 +167,7 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: 🌐 UNK-HYSTERIA-16
+- name: 🌐 UNK-HYSTERIA-15
   type: hysteria
   server: fan.193919.xyz
   port: 55443
@@ -189,7 +179,7 @@ proxies:
   - h3
   up: 11
   down: 55
-- name: 🌐 UNK-HYSTERIA-17
+- name: 🌐 UNK-HYSTERIA-16
   type: hysteria
   server: 142.249.37.83
   port: 33333
@@ -201,90 +191,22 @@ proxies:
   - h3
   up: 11
   down: 55
-- name: 🌐 UNK-NAIVE-18
+- name: 🌐 UNK-NAIVE-17
   type: http
   server: fan.193919.xyz
   port: 33556
   username: dongtaiwang.com
   password: dongtaiwang.com
   tls: true
-- name: 🇩🇪 DE-HYSTERIA-19
-  type: hysteria
-  server: 5.83.129.143
-  port: 26691
-  auth-str: dongtaiwang.com
-  sni: apple.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  protocol: udp
-  up: 11 Mbps
-  down: 55 Mbps
-- name: 🌐 UNK-HYSTERIA-20
-  type: hysteria
-  server: 2a14:7584:d099::a
-  port: 26691
-  auth-str: dongtaiwang.com
-  sni: apple.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-  protocol: udp
-  up: 11 Mbps
-  down: 55 Mbps
-- name: 🇫🇷 FR-HYSTERIA-21
+- name: 🇫🇷 FR-HYSTERIA-18
   type: hysteria
   server: 2001:bc8:32d7:17b::2
   port: 11000
-  password: dongtaiwang.com
   auth-str: dongtaiwang.com
   sni: apple.com
   skip-cert-verify: true
   alpn:
   - h3
-  up: 11
-  down: 55
-- name: 🇫🇷 FR-HYSTERIA2-22
-  type: hysteria2
-  server: 2001:bc8:32d7:17b::8
-  port: 22000
-  password: dongtaiwang.com
-  auth-str: dongtaiwang.com
-  sni: apple.com
-  skip-cert-verify: true
-  alpn:
-  - h3
-- name: 🇫🇷 FR-VLESS-23
-  type: vless
-  server: 2001:bc8:32d7:302::13
-  port: 34324
-  uuid: 26c462ba-a90c-4814-9d7c-a629bc0bdb5c
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  udp: true
-  sni: dash.cloudflare.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: pHn5CHa2P6-lNBIkTOI3zJQN19jfNFkXxGFuyefpP0M
-    short-id: ''
-- name: 🇫🇷 FR-TUIC-24
-  server: 2001:bc8:32d7:302::16
-  port: 34997
-  type: tuic
-  uuid: 8687b6e0-ef24-4cd2-bcd2-02d3732bf554
-  password: dongtaiwang.com
-  alpn:
-  - h3
-  sni: bing.com
-  skip-cert-verify: true
-  reduce-rtt: true
-  udp-relay-mode: native
-  congestion-controller: bbr
-- name: 🌐 UNK-NAIVE-25
-  type: http
-  server: naive1.336892.xyz
-  port: 22338
-  username: dongtaiwang.com
-  password: dongtaiwang.com
-  tls: true
+  protocol: udp
+  up: 11 Mbps
+  down: 55 Mbps
